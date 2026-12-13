@@ -15,7 +15,7 @@ on the [web site](https://cvxr.com/cvx), for further developments.
 
 ### Introduction
 
-CVX is a Matlab package for convex optimizaton.
+CVX is a Matlab package for convex optimization.
 To learn more about what CVX is and how to use it, please visit our
 [web site](https://cvxr.com/cvx), read the
 [users' guide](https://cvxr.com/cvx/doc), and browse the
